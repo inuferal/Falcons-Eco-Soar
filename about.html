@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Falcons Eco-Soar promotes environmental awareness and sustainable actions on campus.">
+    <title>About Us - Falcons Eco-Soar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <div class="header-left">
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+                <a href="index.html" class="logo">FALCONS ECO-SOAR</a>
+                <nav aria-label="Main navigation">
+                    <ul class="nav-links" id="navLinks">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html" aria-current="page">About Us</a></li>
+                        <li><a href="advocacies.html">Advocacies</a></li>
+                        <li><a href="seven-steps.html">Seven Steps</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="header-right"><a href="contact.html" class="btn-donate">Join Us</a></div>
+        </div>
+    </header>
+    <main id="main-content">
+
+        <section>
+            <div class="container">
+                <h1>About Falcons Eco-Soar</h1>
+                <div class="two-column">
+                    <div>
+                        <h2>Protecting our campus, protecting our future</h2>
+                        <p>Falcons Eco-Soar is a student-led environmental campaign that encourages everyone in the school community to care for the planet through simple and meaningful actions.</p>
+                        <p>We believe that protecting the environment is a shared responsibility. By learning, working together, and building sustainable habits, students can help create a cleaner and healthier campus.</p>
+                        <a class="btn-yellow" href="contact.html">Soar With Us</a>
+                    </div>
+                    <figure><img src="images/ayy.jpg" alt="Lush green forest representing the natural environment we aim to protect"><figcaption>A healthy environment supports people, wildlife, and future generations.</figcaption></figure>
+                </div>
+            </div>
+        </section>
+        <section class="section-light">
+            <div class="container">
+                <h2>Our mission and vision</h2>
+                <div class="cards-grid">
+                    <article class="card" style="padding:20px"><h3>Our Mission</h3><p>To encourage students to practice environmental responsibility through awareness, teamwork, and everyday sustainable actions.</p></article>
+                    <article class="card" style="padding:20px"><h3>Our Vision</h3><p>A school community where caring for nature is part of daily life and every student feels empowered to make a positive difference.</p></article>
+                    <article class="card" style="padding:20px"><h3>Our Values</h3><p>Responsibility, cooperation, respect for nature, resourcefulness, and commitment to a sustainable future.</p></article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div class="footer-inner">
+            <strong>FALCONS ECO-SOAR</strong>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="advocacies.html">Advocacies</a></li>
+                <li><a href="seven-steps.html">Seven Steps</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="footer-meta">A student-led campaign promoting a cleaner, greener, and more sustainable campus.</p>
+        </div>
+    </footer>
+    <script>
+(function () {
+            const menuToggle = document.getElementById('menuToggle');
+            const navLinks = document.getElementById('navLinks');
+
+            if (!menuToggle || !navLinks) {
+                return;
+            }
+
+            menuToggle.addEventListener('click', function () {
+                const isOpen = navLinks.classList.toggle('active');
+                menuToggle.setAttribute('aria-expanded', String(isOpen));
+            });
+})();
+    </script>
+</body>
+</html>
